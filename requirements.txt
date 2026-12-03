@@ -1,0 +1,6 @@
+@"
+chromadb>=0.5.0
+langchain-text-splitters>=0.3.0
+pypdf>=5.0.0
+google-genai>=1.0.0
+"@ | Out-File -Encoding utf8 requirements.txt
