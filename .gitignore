@@ -1,6 +1,9 @@
-@"
-venv/
+﻿venv/
 chroma_db/
 __pycache__/
 .env
-"@ | Out-File -Encoding utf8 .gitignore
+.env.local
+*.pyc
+ingest_backup.py
+data/project_nova.txt
+data/project_nova_test.txt
